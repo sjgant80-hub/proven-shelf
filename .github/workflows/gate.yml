@@ -29,6 +29,10 @@ jobs:
         with:
           node-version: '20'
       - run: npm test
+      - name: the page holds to the house standard (the ship gate and the reading check) and cannot drift back
+        run: node --test house.test.mjs
+      - name: the page is what tools/build-house.mjs builds from page/legacy.html and the records
+        run: node tools/build-house.mjs --check
 
   # Own fresh runner, never downstream of another job's churn (the witness repo's lesson).
   witness-gate:
