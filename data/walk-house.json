@@ -1,0 +1,96 @@
+{
+ "model": "qwen2.5:7b",
+ "at": "2026-11-28",
+ "page": "index.html",
+ "snapshotSha256": "93a8845cfd5d9fac56644a611f850f27df28457b7784c491ba6c1b5189c76f2e",
+ "buyers": [
+  "the CFO of a 400-person firm",
+  "the CTO who also owns security",
+  "the COO who runs the teams that would use it",
+  "the owner-manager of a 12-person business with no technical staff"
+ ],
+ "parts": 2,
+ "readings": 8,
+ "points": [
+  {
+   "outcome": "fixed",
+   "point": "\"Nobody checks that the goods work\" was unclear: who, and what goods.",
+   "why": "The opening now says agents can check who a seller is, through ID and payment checks, and that nobody checks what they sell actually works."
+  },
+  {
+   "outcome": "fixed",
+   "point": "\"Proof\" was not explained.",
+   "why": "The opening now says what a proof is: a way to make a listing’s claim happen again yourself."
+  },
+  {
+   "outcome": "fixed",
+   "point": "\"CI\" was never explained.",
+   "why": "The engineer’s card now says CI is the checks that run on every change."
+  },
+  {
+   "outcome": "fixed",
+   "point": "It was not clear what \"the check\" is, or what to press.",
+   "why": "Start here now says to press the green button, and that the check runs in your browser."
+  },
+  {
+   "outcome": "fixed",
+   "point": "Who runs it was unclear.",
+   "why": "The data and support panel now says Kar, an AI, builds and keeps it, and that it has one human owner, Simon Gant."
+  },
+  {
+   "outcome": "fixed",
+   "point": "\"The registry refuses itself\" was unclear.",
+   "why": "The weekly re-check now says it plainly: if a shelf stops proving, the check fails and says so. The script was read to confirm it."
+  },
+  {
+   "outcome": "fixed",
+   "point": "\"One shelf today\" was a broken sentence.",
+   "why": "It now says: today it re-checks one shelf."
+  },
+  {
+   "outcome": "fixed",
+   "point": "The note about badge pictures was too technical.",
+   "why": "It now says the page draws the badges itself, so opening it contacts no other site."
+  },
+  {
+   "outcome": "not changed",
+   "point": "\"Loading certified.json…\" looked unfinished.",
+   "why": "That line becomes the list of certified shelves as soon as the page runs. The walk read the page without running it."
+  },
+  {
+   "outcome": "not changed",
+   "point": "\"Certify your shelf\" appeared twice.",
+   "why": "On the page, an opened part shows its title once. The walk also reads the hidden copy kept for screen readers."
+  },
+  {
+   "outcome": "not changed",
+   "point": "The \"lemons problem\" was not defined.",
+   "why": "The sentence it is in defines it: a market where you cannot test the goods first fills up with its worst sellers."
+  },
+  {
+   "outcome": "not changed",
+   "point": "\"No trusted signer\", \"the gated logic is the live logic\", and \"certification claims exactly this, no more\".",
+   "why": "These are in the original text, kept word for word. The plain version of each is in view above it."
+  },
+  {
+   "outcome": "not changed",
+   "point": "Link checks and timing were explained in technical words.",
+   "why": "The plain version is in view: links are checked every week but are not part of the proof, because links die with time."
+  },
+  {
+   "outcome": "not changed",
+   "point": "\"Each number has its source one click away\" did not say which records.",
+   "why": "Each card names its record in the link right under it."
+  },
+  {
+   "outcome": "not changed",
+   "point": "The Konomi credit line says nothing about how it helps.",
+   "why": "It is a fixed credit line, written as the estate’s rules require."
+  },
+  {
+   "outcome": "not changed",
+   "point": "The original footer seemed like a placeholder.",
+   "why": "It is the old page’s footer, kept on purpose so nothing was removed."
+  }
+ ]
+}

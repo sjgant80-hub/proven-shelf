@@ -106,7 +106,7 @@ const partRows = gated.map((g, i) => { const [nm, line] = PART[g.file] || [g.fil
 const PLAIN_PARTS = [
   ['shelf-cli.mjs', 'The command line', 'runs the gate on your shelf, and checks anyone’s certificate'],
   ['action.yml', 'The CI step', 'runs the gate on every change to your shelf, so a broken listing fails the build'],
-  ['certify.mjs', 'The weekly re-check', `fetches each certified shelf again and runs the gate; ${shelves.length === 1 ? 'one shelf' : fmt(shelves.length) + ' shelves'} today`],
+  ['certify.mjs', 'The weekly re-check', `fetches each certified shelf again and runs the gate. If one stops proving, the check fails and says so. Today it re-checks ${shelves.length === 1 ? 'one shelf' : fmt(shelves.length) + ' shelves'}.`],
 ];
 const partsHtml = partRows.concat(PLAIN_PARTS.map(([file, nm, line], i) => `<div class="srow" title="${esc(file)}"><div class="d">${String(gated.length + i + 1).padStart(2, '0')}</div><div class="nm"><b>${esc(nm)}</b><span>${esc(line)}</span></div></div>`)).join('');
 
@@ -114,7 +114,7 @@ const ROLES = [
   ['AI agents that buy', 'Prefer a shelf where every item carries a proof you can run, not a promise you have to trust.', ['for-agents', 'Why it matters to an agent']],
   ['Shops that sell to agents', 'Show buyers that every listing works. A broken listing fails your own build before a buyer sees it.', ['adopt', 'Certify your shelf']],
   ['Marketplaces', 'Hold every seller to the same check, and show which shelves pass it.'],
-  ['The engineer', 'One step in CI and one command. Mint the certificate once and show the badge.'],
+  ['The engineer', 'One step in CI, the checks that run on every change, and one command. Mint the certificate once and show the badge.'],
   ['Security and risk', 'A claim anyone can check again, with the exact rules it was held to. No account and no secret.'],
   ['The person who signs off', 'A shelf that proves itself every week, and says plainly when it cannot.'],
 ];
@@ -199,7 +199,7 @@ ${LOCAL_CSS.trim()}
   <div class="wrap hero-in">
     <p class="eyebrow reveal">For shops that sell to AI agents</p>
     <h1>Every listing carries a proof. <em>Run it yourself.</em></h1>
-    <p class="lede reveal">AI agents can check who is selling. Nobody checks that the goods work. A proven shelf is a shop list where every item carries a proof that anyone can run again. The check runs here, in your browser.</p>
+    <p class="lede reveal">AI agents can already check who a seller is, through ID and payment checks. Nobody checks that what they sell actually works. A proven shelf is a shop list where every item carries a proof: a way to make its claim happen again yourself.</p>
   </div>
   <p class="facet" id="facet" aria-live="polite">${esc(facet)}</p>
 </header>
@@ -219,7 +219,7 @@ ${LOCAL_CSS.trim()}
     <p class="kline reveal">Start here</p>
     <h2 class="claim reveal">Three steps. <b>No sign-up.</b></h2>
     <ol class="steps-now reveal">
-      <li>Press the green button in the box below.</li>
+      <li>Press the green button in the box below. The check runs here, in your browser.</li>
       <li>It fetches our shop's list and its proof, and runs the same check here, in your browser.</li>
       <li>Read the answer. HOLDS means the proof came out the same again.</li>
     </ol>
@@ -265,10 +265,11 @@ ${LOCAL_CSS.trim()}
     <details class="honest reveal"><summary>Your data, who owns it, and support</summary><div class="in">
       <p>The check runs in your browser. It fetches only the files of the shelf you point it at. Nothing you type is sent to us.</p>
       <p>It is open code under the MIT licence. Your copy is yours to run, change and keep, with or without us.</p>
-      <p>It is supplied by ${SUPPLIER}. Support is agreed per deployment, in each deployment's agreement.</p></div></details>
+      <p>It is supplied by ${SUPPLIER}. Support is agreed per deployment, in each deployment's agreement.</p>
+      <p>It is built and kept by Kar, an AI. It has one human owner, Simon Gant.</p></div></details>
     <details class="honest reveal"><summary>What changed on this page</summary><div class="in">
       <p>This page was rebuilt to the house standard. Nothing was taken out: every part of the old page is below, one click away.</p>
-      <p>The old page fetched its badge pictures from another website. They are now drawn on this page from the badge files themselves, so the page asks no other site for anything when it opens.</p>
+      <p>The old page loaded its badge pictures from another website. Now the page draws them itself, so opening it contacts no other site.</p>
       <p>The gate, its tests and its records were not changed. The script that runs the check changed in one line only: the one that drew those badge pictures.</p></div></details>
     <details class="honest reveal"><summary>What a buyer walk found, and what was done</summary><div class="in">
       ${walkHtml}</div></details>
